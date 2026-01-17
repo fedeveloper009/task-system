@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="shortcut icon" href="favicon/favicon.ico" type="image/x-icon">
+  </head>
+  <body>
+    <h1 class="Title">Welcome to the Task Manager</h1>
+    <div class="box">
+      <p>Input your tasks here:</p>
+      <div id="task-input">
+        <input type="text" id="new-task" placeholder="Enter a new task" />
+      </div>
+      <div id="buttons-container">
+        <button class="add-task">
+          <img src="/src/add.svg" alt="add task" />
+        </button>
+        <button class="clear-tasks">
+          <img src="src/remove.svg" alt="remove task" />
+        </button>
+      </div>
+    </div>
+    <div id="task-list">
+      <p>As tasks apareceram aqui</p>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
